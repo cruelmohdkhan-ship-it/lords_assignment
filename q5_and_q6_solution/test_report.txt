@@ -1,0 +1,88 @@
+==== Automated License Plate Similarity Tests ====
+
+Total tests run: 1000
+✅ Passed: 284
+❌ Failed: 5
+⚠️ Skipped: 0
+
+---- Failed Test Details ----
+q6_solution/test_q6.py::test_valid_plates[QW85EU5373-AR42ZZ6614]
+s1 = 'QW85EU5373', s2 = 'AR42ZZ6614'
+
+    @pytest.mark.parametrize("s1, s2", valid_pairs)
+    def test_valid_plates(s1, s2):
+        similarity, report = string_similarity(s1, s2)
+        # Valid plates should almost always have some similarity
+>       assert similarity > 0, f"Valid plates wrongly returned 0%\n{s1} vs {s2}\nReport:\n{report}"
+E       AssertionError: Valid plates wrongly returned 0%
+E         QW85EU5373 vs AR42ZZ6614
+E         Report:
+E         Mismatch: QW85EU5373 -> AR42ZZ6614
+E       assert 0.0 > 0
+
+q6_solution\test_q6.py:37: AssertionError
+
+q6_solution/test_q6.py::test_valid_plates[MG61SJ6010-XW88TY3997]
+s1 = 'MG61SJ6010', s2 = 'XW88TY3997'
+
+    @pytest.mark.parametrize("s1, s2", valid_pairs)
+    def test_valid_plates(s1, s2):
+        similarity, report = string_similarity(s1, s2)
+        # Valid plates should almost always have some similarity
+>       assert similarity > 0, f"Valid plates wrongly returned 0%\n{s1} vs {s2}\nReport:\n{report}"
+E       AssertionError: Valid plates wrongly returned 0%
+E         MG61SJ6010 vs XW88TY3997
+E         Report:
+E         Mismatch: MG61SJ6010 -> XW88TY3997
+E       assert 0.0 > 0
+
+q6_solution\test_q6.py:37: AssertionError
+
+q6_solution/test_q6.py::test_valid_plates[WL46MQ1744-HH30DE5092]
+s1 = 'WL46MQ1744', s2 = 'HH30DE5092'
+
+    @pytest.mark.parametrize("s1, s2", valid_pairs)
+    def test_valid_plates(s1, s2):
+        similarity, report = string_similarity(s1, s2)
+        # Valid plates should almost always have some similarity
+>       assert similarity > 0, f"Valid plates wrongly returned 0%\n{s1} vs {s2}\nReport:\n{report}"
+E       AssertionError: Valid plates wrongly returned 0%
+E         WL46MQ1744 vs HH30DE5092
+E         Report:
+E         Mismatch: WL46MQ1744 -> HH30DE5092
+E       assert 0.0 > 0
+
+q6_solution\test_q6.py:37: AssertionError
+
+q6_solution/test_q6.py::test_valid_plates[FQ47DA0698-CG51PM5155]
+s1 = 'FQ47DA0698', s2 = 'CG51PM5155'
+
+    @pytest.mark.parametrize("s1, s2", valid_pairs)
+    def test_valid_plates(s1, s2):
+        similarity, report = string_similarity(s1, s2)
+        # Valid plates should almost always have some similarity
+>       assert similarity > 0, f"Valid plates wrongly returned 0%\n{s1} vs {s2}\nReport:\n{report}"
+E       AssertionError: Valid plates wrongly returned 0%
+E         FQ47DA0698 vs CG51PM5155
+E         Report:
+E         Mismatch: FQ47DA0698 -> CG51PM5155
+E       assert 0.0 > 0
+
+q6_solution\test_q6.py:37: AssertionError
+
+q6_solution/test_q6.py::test_valid_plates[VE88ES5125-UD73BO4343]
+s1 = 'VE88ES5125', s2 = 'UD73BO4343'
+
+    @pytest.mark.parametrize("s1, s2", valid_pairs)
+    def test_valid_plates(s1, s2):
+        similarity, report = string_similarity(s1, s2)
+        # Valid plates should almost always have some similarity
+>       assert similarity > 0, f"Valid plates wrongly returned 0%\n{s1} vs {s2}\nReport:\n{report}"
+E       AssertionError: Valid plates wrongly returned 0%
+E         VE88ES5125 vs UD73BO4343
+E         Report:
+E         Mismatch: VE88ES5125 -> UD73BO4343
+E       assert 0.0 > 0
+
+q6_solution\test_q6.py:37: AssertionError
+
